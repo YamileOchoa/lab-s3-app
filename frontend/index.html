@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Imágenes — Lab S3</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Galería S3</h1>
+        <span>Lab Cloud Storage</span>
+    </header>
+
+    <main>
+
+        <div class="upload-zone">
+            <div class="upload-icon">📷</div>
+            <div class="upload-text">
+                <h2>Subir imagen</h2>
+                <p>JPG, PNG o WEBP · Máximo 5 MB</p>
+            </div>
+            <div class="upload-controls">
+                <label class="file-label" for="file">Elegir archivo</label>
+                <input type="file" id="file" accept="*/*">
+                <span class="file-name" id="fileName">Sin archivo</span>
+                <button id="uploadBtn">Subir</button>
+            </div>
+        </div>
+
+        <div id="status"></div>
+
+        <div class="gallery-header">
+            <h3>Mis imágenes</h3>
+            <span class="gallery-count" id="count">0 archivos</span>
+        </div>
+
+        <div id="gallery"></div>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
